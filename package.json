@@ -1,23 +1,23 @@
 {
   "name": "being-infinity-workshop",
   "version": "1.0.0",
-  "description": "web-development",
-  "main": "index.js",
+  "description": "web - devlopment",
+  "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kodikarthik123/being-infinity-workshop.git"
+    "url": "git+https://github.com/dheerajgoudlingala-design/being-infinity-workshop.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/kodikarthik123/being-infinity-workshop/issues"
+    "url": "https://github.com/dheerajgoudlingala-design/being-infinity-workshop/issues"
   },
-  "homepage": "https://github.com/kodikarthik123/being-infinity-workshop#readme",
+  "homepage": "https://github.com/dheerajgoudlingala-design/being-infinity-workshop#readme",
   "dependencies": {
     "express": "^5.3.0"
   }
