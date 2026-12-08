@@ -45,7 +45,11 @@ function randomUser() {
             userImage.src = data.results[0].picture.large;
             userImage.alt = data.results[0].name.first + " " + data.results[0].name.last;
 
-        
+            const userGender = document.getElementById("user-gender");
+            userGender.innerText = data.results[0].gender;
+
+            const userName = document.getElementById("user-name");
+            userName.innerText = data.results[0].name.first + " " + data.results[0].name.last;
         });
 }
 
